@@ -1,0 +1,40 @@
+3:"$Sreact.fragment"
+4:"/shopnochoya-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/shopnochoya-demo/_next/static/chunks/28jgm9zrzm88-.js"
+e:"/shopnochoya-demo/_next/static/chunks/10s61g331hjxb.js"
+f:"/shopnochoya-demo/_next/static/chunks/3mg16rxylj5uc.js"
+10:"/shopnochoya-demo/_next/static/chunks/0j_zitomq_oc4.js"
+11:"/shopnochoya-demo/_next/static/chunks/3irqm3ttcl-q6.js"
+12:"/shopnochoya-demo/_next/static/chunks/3mza44rjqj0qh.js"
+13:I[22016,["$d","$e","$f","$10","$11","$12"],""]
+16:"$Sreact.suspense"
+17:"/shopnochoya-demo/_next/static/chunks/2ydcxshuazsiv.js"
+18:"/shopnochoya-demo/_next/static/chunks/2e2f1g0p88igq.js"
+19:"ConfirmationView"
+1a:I[74518,["$d","$e","$f","$10","$11","$12","$17","$18"],"$19"]
+1b:I[97367,["$4"],"OutletBoundary"]
+1e:"ViewportBoundary"
+1f:I[97367,["$4"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$4"],"$20"]
+22:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$16",null,{"children":["$","$L1a",null,{"orderNumber":"ORD-SEED-009","settings":{"name":"SHOPNOCHOYA THREE PIECE","tagline":"Elegant Three-Piece for Every Occasion","description":"Premium women's three-piece, salwar kameez, and dupatta collections crafted for everyday style, festive moments, and special occasions across Bangladesh.","logoUrl":null,"faviconUrl":null,"phone":null,"email":null,"address":"Dhaka, Bangladesh","businessHours":null,"facebookUrl":null,"instagramUrl":null,"tiktokUrl":null,"youtubeUrl":null,"whatsappUrl":null,"deliveryCharge":60,"freeDeliveryThreshold":null,"deliveryTimeText":null,"currencySymbol":"৳","primaryColor":null,"accentColor":null}}]}],[["$","script","script-0",{"src":"/shopnochoya-demo/_next/static/chunks/2ydcxshuazsiv.js","async":true}],["$","script","script-1",{"src":"/shopnochoya-demo/_next/static/chunks/2e2f1g0p88igq.js","async":true}]],["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$9"}}]]
+c:[["children",{"s":"confirmation","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-4 py-24 text-center","children":[["$","h1",null,{"className":"text-2xl font-bold text-sand-900 dark:text-sand-100","children":"Order not found"}],["$","p",null,{"className":"max-w-sm text-sm text-sand-500 dark:text-sand-400","children":"We couldn't find this order confirmation. The link may be incomplete, or it may have expired (confirmation links stay valid for 30 days). If you placed an order, please contact us with your order number and phone number — we'll find it for you."}],null,["$","$L13",null,{"href":"/","className":"mt-2 inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-sand-900 ring-1 ring-sand-300 hover:bg-sand-100 dark:bg-sand-900 dark:text-sand-100 dark:ring-sand-700 dark:hover:bg-sand-800","children":"Back to Home"}]]}],[]]}]]}],"p":"$@14","v":"$8","s":"$9"},"c":"$Q15"}]]
+a:[["children",{"s":{"n":"orderNumber","t":"d","k":"ORD-SEED-009","s":["confirmation"]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"order","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(invoice)","h":262176,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#6b1f2a"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Order Confirmation | SHOPNOCHOYA THREE PIECE"}],["$","meta","1",{"name":"description","content":"Premium women's three-piece, salwar kameez, and dupatta collections crafted for everyday style, festive moments, and special occasions across Bangladesh."}],["$","meta","2",{"name":"author","content":"SHOPNOCHOYA THREE PIECE"}],["$","link","3",{"rel":"manifest","href":"/shopnochoya-demo/manifest.webmanifest"}],["$","meta","4",{"name":"keywords","content":"three-piece,salwar kameez,lawn three-piece,cotton three-piece,women's ethnic wear Bangladesh,online shopping Bangladesh,buy three-piece online,SHOPNOCHOYA THREE PIECE"}],["$","meta","5",{"name":"creator","content":"SHOPNOCHOYA THREE PIECE"}],["$","meta","6",{"name":"robots","content":"noindex, nofollow"}],["$","meta","7",{"name":"category","content":"Women's Fashion"}],["$","link","8",{"rel":"canonical","href":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/"}],["$","link","9",{"rel":"alternate","hrefLang":"en-BD","href":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/"}],["$","link","10",{"rel":"alternate","hrefLang":"bn-BD","href":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/"}],["$","meta","11",{"property":"og:title","content":"SHOPNOCHOYA THREE PIECE"}],["$","meta","12",{"property":"og:description","content":"Premium women's three-piece, salwar kameez, and dupatta collections crafted for everyday style, festive moments, and special occasions across Bangladesh."}],["$","meta","13",{"property":"og:url","content":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/"}],["$","meta","14",{"property":"og:site_name","content":"SHOPNOCHOYA THREE PIECE"}],["$","meta","15",{"property":"og:locale","content":"en_BD"}],["$","meta","16",{"property":"og:image","content":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/opengraph-image"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"SHOPNOCHOYA THREE PIECE"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"SHOPNOCHOYA THREE PIECE"}],["$","meta","23",{"name":"twitter:description","content":"Premium women's three-piece, salwar kameez, and dupatta collections crafted for everyday style, festive moments, and special occasions across Bangladesh."}],["$","meta","24",{"name":"twitter:image","content":"https://shariful-islam-raiyan.github.io/shopnochoya-demo/opengraph-image"}],["$","link","25",{"rel":"icon","href":"/shopnochoya-demo/icon?80b3e857d3ddc817","type":"image/png","sizes":"32x32"}],["$","link","26",{"rel":"apple-touch-icon","href":"/shopnochoya-demo/apple-icon?41b3813e1d6815bb","type":"image/png","sizes":"180x180"}],["$","$L22","27",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$9"}},"u":"$@24","b":"WsJxNdy8yiCS62Fg4WKrV"}
+1c:null
+24:true
+9:300
+9:C
+14:"$undefined"
+b:"$undefined"
+7:"$undefined"
+23:"$undefined"
+1d:"$undefined"

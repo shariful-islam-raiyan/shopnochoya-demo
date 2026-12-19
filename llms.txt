@@ -1,0 +1,35 @@
+# SHOPNOCHOYA THREE PIECE
+> Premium women's three-piece, salwar kameez, and dupatta collections crafted for everyday style, festive moments, and special occasions across Bangladesh.
+## Shop facts
+- Website: https://shariful-islam-raiyan.github.io/shopnochoya-demo
+- Sells: women's three-piece, salwar kameez, and dupatta collections in Bangladesh
+- Delivery charge: ৳60 nationwide
+- Payment: bKash, Cash on Delivery (manual payment — transaction ID verified before confirmation)
+- Address: Dhaka, Bangladesh
+## Categories
+- [Cotton Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/cotton-three-piece): 2 products — Breathable, soft cotton three-piece sets for everyday comfort.
+- [Lawn Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/lawn-three-piece): 2 products — Premium Pakistani-style lawn three-piece suits in vivid prints.
+- [Embroidered](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/embroidered): 2 products — Hand and machine embroidered three-piece sets with intricate detailing.
+- [Printed](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/printed): 2 products — Vibrant printed three-piece sets for bright, everyday statements.
+- [Party Wear](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/party-wear): 2 products — Elegant occasion-ready three-piece sets for weddings, Eid, and festive nights.
+- [Casual Wear](https://shariful-islam-raiyan.github.io/shopnochoya-demo/category/casual-wear): 2 products — Relaxed, easy-to-style three-piece sets for everyday errands and college.
+## Key pages
+- [Shop all products](https://shariful-islam-raiyan.github.io/shopnochoya-demo/#shop)
+- [Categories](https://shariful-islam-raiyan.github.io/shopnochoya-demo/categories)
+- [Delivery & payment info](https://shariful-islam-raiyan.github.io/shopnochoya-demo/delivery)
+- [Refund & return policy](https://shariful-islam-raiyan.github.io/shopnochoya-demo/refund)
+- [Terms of service](https://shariful-islam-raiyan.github.io/shopnochoya-demo/terms)
+- [Privacy policy](https://shariful-islam-raiyan.github.io/shopnochoya-demo/privacy)
+## Products
+- [Casual Red Cotton Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-casual-red-cotton-three-piece): ৳1,350, in stock, Casual Wear, Cotton
+- [Everyday Floral Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-everyday-floral-three-piece): ৳1,450, in stock, Casual Wear, Cotton
+- [Festive Chiffon Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-festive-chiffon-three-piece): ৳2,690, in stock, Party Wear, Chiffon
+- [Party Wear Pink Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-party-wear-pink-three-piece): ৳2,850, in stock, Party Wear, Georgette
+- [Digital Print Georgette Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-digital-print-georgette-three-piece): ৳1,990, in stock, Printed, Georgette
+- [Printed Cotton Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-printed-cotton-three-piece): ৳1,550, in stock, Printed, Cotton
+- [Grey Embroidered Three-Piece with Dupatta](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-grey-embroidered-three-piece-with-dupatta): ৳2,650, in stock, Embroidered, Lawn
+- [Embroidered Red Cotton Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-embroidered-red-cotton-three-piece): ৳2,150, in stock, Embroidered, Cotton
+- [Rose Print Lawn Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-rose-print-lawn-three-piece): ৳2,050, in stock, Lawn Three-Piece, Lawn
+- [Pink Floral Lawn Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-pink-floral-lawn-three-piece): ৳1,690, in stock, Lawn Three-Piece, Lawn
+- [Beige Linen-Cotton Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-beige-linen-cotton-three-piece): ৳1,850, in stock, Cotton Three-Piece, Cotton
+- [Soft Cotton Floral Three-Piece](https://shariful-islam-raiyan.github.io/shopnochoya-demo/product/sample-soft-cotton-floral-three-piece): ৳1,450, in stock, Cotton Three-Piece, Cotton
